@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\css\bootstrap.css" />
+    <None Include="wwwroot\css\bootstrap.min.css" />
+    <None Include="wwwroot\css\font-awesome.min.css" />
+    <None Include="wwwroot\css\fontawesome.min.css" />
+    <None Include="wwwroot\css\style.css" />
+    <None Include="wwwroot\fonts\glyphicons-halflings-regular.eot" />
+    <None Include="wwwroot\fonts\glyphicons-halflings-regular.svg" />
+    <None Include="wwwroot\fonts\glyphicons-halflings-regular.ttf" />
+    <None Include="wwwroot\fonts\glyphicons-halflings-regular.woff" />
+    <None Include="wwwroot\fonts\glyphicons-halflings-regular.woff2" />
+    <None Include="wwwroot\images\actas.jpg" />
+    <None Include="wwwroot\images\actas_portada.jpg" />
+    <None Include="wwwroot\images\eegg2016-trans.png" />
+    <None Include="wwwroot\images\estadistico.png" />
+    <None Include="wwwroot\images\f-actas.jpg" />
+    <None Include="wwwroot\images\f-participacion.jpg" />
+    <None Include="wwwroot\images\f-presidencial.jpg" />
+    <None Include="wwwroot\images\icono_extranjero.jpg" />
+    <None Include="wwwroot\images\icono_nacional.jpg" />
+    <None Include="wwwroot\images\keyko.jpg" />
+    <None Include="wwwroot\images\mp-sin.jpg" />
+    <None Include="wwwroot\images\onpe-trans.png" />
+    <None Include="wwwroot\images\participacion.jpg" />
+    <None Include="wwwroot\images\participacion_portada.jpg" />
+    <None Include="wwwroot\images\pkk.jpg" />
+    <None Include="wwwroot\images\presidenciales.jpg" />
+    <None Include="wwwroot\images\procesacon.jpg" />
+    <None Include="wwwroot\images\procesasin.jpg" />
+    <None Include="wwwroot\images\simbolo_keyko.jpg" />
+    <None Include="wwwroot\images\simbolo_pkk.jpg" />
+    <None Include="wwwroot\images\sinprocesa.jpg" />
+    <None Include="wwwroot\images\votacion.png" />
+    <None Include="wwwroot\images\votos_validos.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Content\css\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.23" />
+  </ItemGroup>
+
+</Project>
