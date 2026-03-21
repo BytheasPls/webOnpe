@@ -1080,3 +1080,7 @@ p {
 	padding-left: 15px;
 	padding-right: 15px;
 }
+
+.filatabla:hover {
+	color: white;
+}
